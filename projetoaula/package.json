@@ -1,0 +1,23 @@
+{
+  "name": "meu-node-supabase",
+  "version": "1.0.0",
+  "description": "API CRUD de alunos com Node.js + Supabase (material da aula)",
+  "main": "index.js",
+  "scripts": {
+    "demo": "node index.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "supabase",
+    "express",
+    "crud"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.112.2",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
